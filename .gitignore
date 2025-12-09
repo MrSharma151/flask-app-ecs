@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env/
+Dockerfile-multi~
+.idea/
+.vscode/
+*.log
+
